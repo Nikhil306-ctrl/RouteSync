@@ -53,6 +53,7 @@ const EXPECTED_FILES = [
   '20261125100500_fix_route_order_uuid_pattern.sql',
   '20261126100100_phase7_live_operations.sql',
   '20261127100100_phase8_security_reliability.sql',
+  '20261202100100_realtime_publication.sql',
 ];
 
 const migrationFiles = fs.existsSync(migrationsDir)

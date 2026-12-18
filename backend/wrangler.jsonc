@@ -4,7 +4,7 @@
   "main": "src/index.js",
   "compatibility_date": "2026-11-24",
   "vars": {
-    "CORS_ORIGIN": "https://routesync.vijapurnikhil61.workers.dev,http://localhost:5173"
+    "CORS_ORIGIN": "https://routesync.vijapurnikhil61.workers.dev,https://routesync.routesync-backend.workers.dev,http://localhost:5173"
   },
   "triggers": { "crons": [] },
   "assets": {

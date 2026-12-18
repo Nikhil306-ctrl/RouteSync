@@ -11,6 +11,31 @@
   </p>
 </div>
 
+## Project at a glance
+
+**RouteSync coordinates food delivery across four role-specific portals, checking operational constraints before recording dispatch decisions.**
+
+| | Evidence |
+|---|---|
+| **Project type** | Academic team prototype (Team 05, KLE Technological University). |
+| **My contribution — Nikhil Vijapur** | E2 — Data & Validation: order/rider eligibility checks, including timing and coordinate validation before assignment persistence. [Full team credits](#academic-team-and-contributions). |
+| **Engineering focus** | Constraint-based dispatch, role-gated APIs, PostgreSQL validation, and auditable order lifecycle. |
+| **Review in 60 seconds** | [Actual portal screenshots](#portal-showcase) · [Architecture](#four-engine-architecture) · [Testing and verification](#testing-and-verification) · [GitHub Actions CI](https://github.com/Nikhil306-ctrl/RouteSync/actions/workflows/ci.yml) |
+
+**Try it:** [Open hosted demo](https://routesync.vijapurnikhil61.workers.dev) (sign-in and database-backed workflows depend on the configured Supabase project). For a no-login walkthrough, see the [actual customer, restaurant, rider and admin screenshots](#portal-showcase). To reproduce the local checks, use Node.js 22.12+ and run:
+
+```bash
+git clone https://github.com/Nikhil306-ctrl/RouteSync.git
+cd RouteSync
+npm run install:all
+npm run test:local
+npm run build
+```
+
+The local checks and build do not require a live Supabase database. For a full interactive local run, follow [Local installation](#local-installation), configure your own development Supabase project and apply migrations. The live demo is not a guarantee of currently functioning authenticated workflows.
+
+---
+
 <div align="center">
   <img src="docs/assets/delivery-journey.gif" alt="Illustrated cinematic RouteSync delivery journey showing a scooter moving through restaurant preparation, scheduling, rider assignment, tracking, and completion" width="348" style="max-width:100%;height:auto;" />
   <p><em>Illustrated cinematic delivery journey — not application footage.</em></p>
